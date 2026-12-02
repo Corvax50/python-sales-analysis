@@ -1,0 +1,12 @@
+# Python 3.12 (see .python-version).
+# Install with: pip install -r requirements.txt
+
+# Analysis
+pandas==3.1.2
+matplotlib==3.11.2
+jupyter==1.1.1
+openpyxl==3.1.5
+
+# Lint, format, and tests
+ruff==0.17.6
+pytest==9.2.0
