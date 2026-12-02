@@ -1,0 +1,5 @@
+target-version = "py312"
+line-length = 88
+
+# Notebooks and Markdown are written by hand. Ruff covers Python modules.
+extend-exclude = ["*.ipynb", "*.md"]
