@@ -120,3 +120,7 @@ The working agreement is in [CONTRIBUTING.md](CONTRIBUTING.md) (Spanish). The st
 > Leave this placeholder in place until that work exists.
 
 <!-- KEY_FINDINGS -->
+
+## License
+
+The repository code is licensed under the Apache License 2.0. The `LICENSE` and `NOTICE` files are added in the pull request that follows this one. The Online Retail II dataset remains under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode); the citation is in the Dataset section.
